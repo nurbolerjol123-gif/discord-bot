@@ -12,3 +12,67 @@
     "lang_set": "Хэл Монгол болж солигдлоо."
   }
 }
+{
+  "en": {
+    "welcome_set": "Welcome channel set to {channel}.",
+    "rules_title": "Server Rules",
+    "rules_body": "1. Be respectful.\n2. No spam.\n3. Follow Discord ToS.",
+    "lang_set": "Language changed to English.",
+    "announce_sent": "Announcement sent to {channel}.",
+    "announce_title": "Announcement",
+    "userinfo_title": "User Info",
+    "userinfo_tag": "User",
+    "userinfo_id": "ID",
+    "userinfo_joined": "Joined Server",
+    "owo_title": "OwOify",
+    "hug_msg": "{user} hugged {target}!",
+    "pat_msg": "{user} patted {target}!",
+    "ball_title": "Magic 8-Ball",
+    "ball_answers": [
+      "Yes, definitely.",
+      "OwO maybe...",
+      "Ask again later.",
+      "No way, sorry."
+    ],
+    "bal_msg": "{user} has **{coins}** coins.",
+    "daily_ok": "You claimed **{amount}** daily coins!",
+    "daily_wait": "Come back in **{time}**.",
+    "work_ok": "You worked and earned **{amount}** coins!",
+    "work_wait": "Rest for **{time}** before working again.",
+    "rob_ok": "You robbed **{amount}** coins from {target}!",
+    "rob_fail": "Caught! You paid **{amount}** coins to {target}.",
+    "rob_poor": "Not enough coins to rob.",
+    "lb_title": "Leaderboard"
+  },
+  "mn": {
+    "welcome_set": "Мэндчилгээний сувгийг {channel} болгож тохирууллаа.",
+    "rules_title": "Серверийн дүрэм",
+    "rules_body": "1. Бие биеэ хүндэлнэ.\n2. Спам хийхгүй.\n3. Discord-ийн дүрмийг баримтална.",
+    "lang_set": "Хэл Монгол болж солигдлоо.",
+    "announce_sent": "Мэдэгдлийг {channel} суваг руу явууллаа.",
+    "announce_title": "Мэдэгдэл",
+    "userinfo_title": "Хэрэглэгчийн мэдээлэл",
+    "userinfo_tag": "Хэрэглэгч",
+    "userinfo_id": "ID",
+    "userinfo_joined": "Серверт орсон",
+    "owo_title": "OwOify",
+    "hug_msg": "{user} нь {target}-ийг тэвэрлээ!",
+    "pat_msg": "{user} нь {target}-ийн толгойг илж байна!",
+    "ball_title": "Шидэт бөмбөг",
+    "ball_answers": [
+      "Тийм ээ, яг мөн.",
+      "OwO магадгүй...",
+      "Дараа дахиад асуу.",
+      "Үгүй ээ, уучлаарай."
+    ],
+    "bal_msg": "{user} дээр **{coins}** зоос байна.",
+    "daily_ok": "Өдрийн шагнал **{amount}** зоос авлаа!",
+    "daily_wait": "**{time}** дараа дахин авна уу.",
+    "work_ok": "Ажиллаад **{amount}** зоос оллоо!",
+    "work_wait": "**{time}** амраад дахин ажиллаарай.",
+    "rob_ok": "{target}-ээс **{amount}** зоос дээрэмдлээ!",
+    "rob_fail": "Баригдчихлаа! {target}-д **{amount}** зоос төллөө.",
+    "rob_poor": "Дээрэмдэхэд хангалттай зоос алга.",
+    "lb_title": "Топ жагсаалт"
+  }
+}
