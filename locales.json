@@ -1,1 +1,14 @@
-
+{
+  "en": {
+    "welcome_set": "Welcome channel set to {channel}.",
+    "rules_title": "Server Rules",
+    "rules_body": "1. Be respectful.\n2. No spam.\n3. Follow Discord ToS.",
+    "lang_set": "Language changed to English."
+  },
+  "mn": {
+    "welcome_set": "Мэндчилгээний сувгийг {channel} болгож тохирууллаа.",
+    "rules_title": "Серверийн дүрэм",
+    "rules_body": "1. Бие биеэ хүндэлнэ.\n2. Спам хийхгүй.\n3. Discord-ийн дүрмийг баримтална.",
+    "lang_set": "Хэл Монгол болж солигдлоо."
+  }
+}
